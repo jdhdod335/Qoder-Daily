@@ -2,8 +2,10 @@ name: Qoder Daily
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "5 2 * * *"
+  # schedule 已停用：GitHub 免费队列延迟 14~16 小时，触发点全部漂到凌晨窗口外。
+  # 改由 WorkBuddy 云端定时任务每天 12:00 调用 dispatch 接口触发。
+  # schedule:
+  #   - cron: "0 4 * * *"
 
 permissions:
   contents: read
